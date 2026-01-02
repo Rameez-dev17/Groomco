@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - GroomCo</title>
+    <style>
+        :root {
+          --primary: #1E4F6D;
+          --primary-light: #5EA8D0;
+          --secondary: #EF476F;
+          --text-main: #1D3557;
+          --white: #FFFFFF;
+          --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+          --shadow-md: 0 10px 15px -3px rgba(30, 79, 109, 0.15);
+          --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          --transition-fast: 0.2s ease;
+        }
+
+        /* NAVBAR STYLES SCOPED */
+        header {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 15px 40px;
+          position: sticky;
+          top: 0;
+          background-color: rgba(255, 255, 255, 0.9);
+          backdrop-filter: blur(12px);
+          z-index: 1000;
+          box-shadow: var(--shadow-sm);
+          border-bottom: 1px solid rgba(255,255,255,0.3);
+          font-family: "Nunito", sans-serif;
+        }
+        
+        header img.nav-logo {
+          height: 80px;
+          width: 80px;
+          border-radius: 50%;
+          background-color: var(--white);
+          object-fit: cover;
+          transition: var(--transition-normal);
+          box-shadow: var(--shadow-md);
+          border: 2px solid var(--primary-light);
+        }
+
+        .sidebar {
+          margin-left: 20px;
+          background: white;
+          border: 1px solid rgba(0,0,0,0.05);
+          border-radius: 60px;
+          display: flex;
+          align-items: center;
+          height: 65px;
+          padding: 0 30px;
+          flex-grow: 1;
+          box-shadow: var(--shadow-sm);
+        }
+
+        .logo-text {
+          font-size: 28px;
+          font-weight: 800;
+          background: linear-gradient(135deg, var(--primary), var(--primary-light));
+          -webkit-background-clip: text;
+          background-clip: text;
+          -webkit-text-fill-color: transparent;
+          padding-right: 40px;
+          cursor: default;
+          font-family: inherit;
+        }
+
+        .sidebar ul {
+          display: flex;
+          list-style: none;
+          gap: 30px;
+          margin-left: auto;
+          padding: 0;
+        }
+
+        .sidebar ul a {
+          text-decoration: none;
+          font-size: 17px;
+          font-weight: 700;
+          color: var(--text-main);
+          transition: var(--transition-fast);
+          padding: 8px 12px;
+          border-radius: 20px;
+          font-family: inherit;
+        }
+
+        .sidebar ul a:hover {
+          color: var(--secondary);
+          background-color: rgba(239, 71, 111, 0.05);
+        }
+
+        /* ORIGINAL CONTACT STYLES */
+        *{
+            margin: 0;
+        }
+        #form-flex form{
+            background-color: grey;
+            height: 150px;
+            width: 200px;
+            font-size: 20px;
+            width:500px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+        }
+        #text{
+            width: 180px;
+            height: 50px;
+            text-align: start;
+        }
+        #review{
+            background-color: rgba(0, 0, 0, 0.441);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            text-align: center;
+            width: 500px;
+            height: 400px;
+            padding-top: 60px;
+            position: relative;
+            right: 160px;
+            border-radius: 20px;
+        }
+        #main-flex{
+            display: flex;
+            flex-direction: row;
+            top: 150px; /* Offset for navbar */
+            position: absolute;
+            justify-content: center;
+            margin-left: 400px;
+        }
+        #image{
+            opacity: 50%;
+        }
+        #img{
+            width: 100%;
+            height: auto;
+        }
+        #flex-map{
+            display: flex;
+            flex-direction: row ;
+            height: auto;
+            margin-top: 50px;
+            padding:0 150px;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+        }
+        #find{
+            text-align: center;
+            background-color: black;
+            color: white
+        }
+        #details-box {
+            background-color: rgba(255, 255, 255, 0.75); /* Transparent background */
+            padding: 35px;
+            border-radius: 20px;
+            color: #1E4F6D; /* Brand color text */
+            flex: 1;
+            max-width: 450px;
+            border: 1px solid rgba(255, 255, 255, 0.3); /* Subtle edge */
+        }
+        #details-box h1, #details-box h2 {
+            margin-bottom: 10px;
+        }
+        #details-box p {
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+        #connect:hover{
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+      <img src="logo.png" alt="logo" class="nav-logo" />
+      <div class="sidebar">
+        <div class="logo-text">🐾 GroomCo.</div>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#service">Our Services</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="blog.html">Blogs</a></li>
+          <li><a href="index.html#reviews">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div id="image">
+        <img id="img" src="https://static.vecteezy.com/system/resources/previews/035/769/358/non_2x/pet-owners-who-train-their-dogs-community-of-dog-lovers-men-and-women-play-with-their-pets-flat-graphic-illustration-isolated-on-a-solid-background-vector.jpg">
+    </div>
+    <div id="main-flex">
+        <div id="review">
+        <h2>One-Stop Solution For All Pet-Care Services</h2>
+        <p>9 services, 1000+ vetted partners, 35K app downloads & 1,740 ★4.6 reviews</p>
+        <p>1,800+ Google reviews (★ 4.5)
+            📱 20,000+ app downloads |
+            🏠 35,000+ orders delivered|</p>
+        <p> 👥 20,000+ happy pet parents - 25,000+ Happy pets |</p>
+        <p> ⭐ ⭐ 4 plus years of delivering exceptional pet care services⭐⭐</p> 
+        </div>
+        <div id="form-flex">
+            <form method="post">
+                <caption>CONNECT WITH US</caption><br>
+                <br>
+                <input type="text" placeholder="Name" id="name" style="width: 60%; height: 40px;"></input><br>
+                <input type="email" placeholder="Email" id="email" style="width: 60%; height: 40px;"></input><br>
+                <input type="tel" placeholder="Contact Number" maxlength="13" minlength="10" id="num" style="width: 60%; height: 40px;"></input><br>
+                <input type="text" placeholder="Any Message for us..." id="text" style="width: 60%; height: 70px;"></input><br>
+                <button type="submit" id="connect" style="width: 22%; height: 40px;">BOOK NOW</button><br>
+            </form>
+        </div>
+    </div>
+    
+<div id="flex-map">
+  <div id="details-box">
+        <h1>CONTACT DETAILS</h1>
+        <h2>Email</h2>
+        <p>pawprintsservice@gmail.com</p>
+        <h2>Contact</h2>
+        <p>+91 9301804524, 8984002912</p>
+        <h2>Our Location</h2>
+        <p>Ajeenkya DY University, Lohegaon, Pune, Maharashra, 411001</p>
+  </div>
+  <div style="width:500px; max-width:900px;  border-radius:12px; overflow:hidden; box-shadow:0 0 20px rgba(0,0,0,0.15);" id="mapp">
+    <h1 id="find">Find Us</h1>
+  <iframe
+  width="500px"
+  height="400"
+  style="border:0"
+  loading="lazy"
+  allowfullscreen
+  src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBfGeD3ZfQAjhjT8QkeXzqRTP0GjBUpV7w&q=Ajeenkya+DY+Patil+University,Pune">
+  </iframe>
+  </div>
+</div>
+
+<footer class="footer">
+  <style>
+    .footer {
+      width: 98%;
+      padding: 40px 20px 0;
+      background: #5EA8D033; 
+      color: #333;
+      font-family: "Inter", sans-serif;
+      margin-top: 50px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .footer-left p {
+      font-size: 18px;
+      line-height: 26px;
+      font-weight: 500;
+      color: #444;
+      margin: 0;
+    }
+
+    .footer-center {
+      text-align: center;
+      flex: 1;
+      padding: 20px 10px;
+      border-radius: 10px;
+    }
+
+    .footer-logo {
+      width: 180px;
+      margin-bottom: 15px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+    }
+
+    .social-icons img {
+      width: 24px;
+      height: 24px;
+      opacity: 0.8;
+      transition: 0.2s;
+    }
+
+    .social-icons img:hover {
+      opacity: 1;
+    }
+
+    .footer-right {
+      text-align: right;
+      font-size: 15px;
+      line-height: 22px;
+      color: #444;
+    }
+
+    .footer-right a {
+      color: #444;
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      margin-top: 20px;
+      padding: 12px 0;
+      font-size: 13px;
+      color: #777;
+      border-top: 1px solid #e5e5e5;
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+
+  <div class="footer-top">
+    <div class="footer-left">
+      <p>
+        Get In Touch With Us For<br />
+        The Best Grooming<br />
+        Packages At Your<br />
+        Doorstep!
+      </p>
+    </div>
+
+    <div class="footer-center">
+      <img src="logo.png" alt="woofly logo" class="footer-logo" />
+      <div class="social-icons">
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" alt="Instagram" /></a>
+        <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/960px-LinkedIn_logo_initials.png" alt="LinkedIn" /></a>
+        <a href="#"><img src="https://static.vecteezy.com/system/resources/previews/018/930/698/non_2x/facebook-logo-facebook-icon-transparent-free-png.png" alt="Facebook" /></a>
+      </div>
+    </div>
+
+    <div class="footer-right">
+      <a href="#">Privacy Policy</a> •
+      <a href="#">Terms & Conditions</a><br />
+      <a href="#">Refunds and Cancellations</a>
+      <br /><br />
+
+      <strong>+91 9863812479</strong><br />
+      <a href="mailto:contact@groomco.in">contact@groomco.in</a>
+      <br /><br />
+
+      Lohegaon, Maharashtra, Pune-411001,<br />
+      India
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div>Copyright © 2025 GROOMCO.</div>
+  </div>
+</footer>
+
+</body>
+</html>
